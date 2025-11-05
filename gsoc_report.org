@@ -1,0 +1,26 @@
+:PROPERTIES:
+:ID:       e647c230-fe70-44f4-b0d8-789a385f5dbf
+:END:
+#+title: GSoC Report
+
+* PRs
+** SBOL-utilities
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/323][Bug/idt subdomains]]
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/331][Calculating DNA Sequence Complexity with TWIST B...]]
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/329][Implement helper function]]
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/359][Ignore Backport Properties in SBOL Comparison]]
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/360][Convert Attachment Object]]
+*** [[https://github.com/SynBioDex/SBOL-utilities/pull/332][Generalize Complexity Score Calculatio...]]
+** SBOL-Notebook
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/44][Attachment Object complete tutorial]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/45][Notebook of Implementation Object for pySBOL2]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/42][Participation Object Example pySBOL2]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/40][Interaction Object example pySBOL2]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/41][Functional Component pySBOL2]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/43][Module Object tutorial]]
+*** [[https://github.com/SynBioDex/SBOL-Notebooks/pull/46][pySBOL2 MapsTo object tutorial]]
+* Blogs
+** [[https://www.harsh-dev.xyz/blog/a-perspective-on-sbol-and-the-community/][A Perspective on SBOL and the Community]]
+** [[https://www.harsh-dev.xyz/blog/guide-to-creating-sbol-documents/][Guide to Creating SBOL Documents]]
+** [[https://www.harsh-dev.xyz/blog/intro-to-sbol-specification/][Intro to SBOL Specification]]
+** [[https://www.harsh-dev.xyz/blog/getting-started-with-rdf/][Getting Started with RDF]]
